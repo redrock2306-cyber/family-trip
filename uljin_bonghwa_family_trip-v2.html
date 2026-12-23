@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#174b46">
+<title>울진·봉화 2박 3일 가족여행 일정</title>
+<style>
+:root{--ink:#20312f;--muted:#647572;--green:#174b46;--mint:#eaf3ef;--sand:#f7f3eb;--line:#dce6e1;--white:#fff}
+*{box-sizing:border-box} body{margin:0;background:#f3f6f4;color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif;line-height:1.65}
+.wrap{max-width:900px;margin:auto;padding:20px 16px 48px}
+.hero{background:linear-gradient(135deg,#174b46,#39766a);color:white;border-radius:22px;padding:28px 24px;margin-bottom:18px}
+.eyebrow{font-size:12px;letter-spacing:.12em;opacity:.85;font-weight:700}.hero h1{font-size:clamp(25px,5vw,38px);line-height:1.25;margin:10px 0}.hero p{margin:8px 0 0;color:#e4f1eb}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.pill{background:#ffffff20;border:1px solid #ffffff40;padding:5px 10px;border-radius:999px;font-size:13px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:20px;margin:14px 0;box-shadow:0 5px 18px #173d3510}
+h2{font-size:21px;margin:0 0 14px;color:var(--green)}h3{font-size:17px;margin:0 0 6px}
+.dayhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}.tag{font-size:12px;background:var(--mint);color:var(--green);padding:4px 9px;border-radius:999px;font-weight:700}
+.timeline{border-left:2px solid var(--line);margin-left:7px;padding-left:18px}.item{position:relative;margin:0 0 16px}.item:before{content:"";position:absolute;left:-25px;top:8px;width:10px;height:10px;border-radius:50%;background:#4f897a;border:2px solid white;box-shadow:0 0 0 1px #4f897a}
+.time{font-size:12px;color:var(--green);font-weight:800}.item p{margin:3px 0;color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.mini{background:var(--sand);border-radius:13px;padding:14px}.mini p{font-size:14px;margin:5px 0 0;color:var(--muted)}
+.note{background:#fff8e9;border:1px solid #f0dfb7;border-radius:13px;padding:14px;font-size:14px}
+a{color:#176b61;text-decoration:none;font-weight:650}a:hover{text-decoration:underline}
+ul{padding-left:20px;margin:8px 0}li{margin:4px 0}.small{font-size:12px;color:var(--muted)}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.btn{border:0;border-radius:10px;background:white;color:var(--green);font-weight:750;padding:10px 14px;cursor:pointer}.btn.secondary{background:#ffffff20;color:white;border:1px solid #ffffff55}
+.share-box{display:none;margin-top:14px;background:#ffffff18;border:1px solid #ffffff45;border-radius:14px;padding:14px;font-size:13px}
+.share-box.show{display:block}
+.share-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.share-input{flex:1;min-width:180px;border:0;border-radius:8px;padding:9px 10px;font-size:13px;color:var(--ink);background:white}
+.share-msg{margin:8px 0 0;font-size:12px;color:#e4f1eb;opacity:.95}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:18px 4px}
+@media print{body{background:white}.wrap{max-width:none;padding:0}.hero,.card{break-inside:avoid;box-shadow:none}.actions,.share-box{display:none !important}.card{margin:10px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div class="eyebrow">FAMILY TRIP · 2026.12.24 — 12.26</div>
+  <h1>울진·봉화<br>2박 3일 가족여행</h1>
+  <p>통고산 자연휴양림 · 울진해양과학관 · 분천역 산타마을</p>
+  <div class="meta"><span class="pill">성인 6명</span><span class="pill">초등학생 1명</span><span class="pill">미취학 3명</span><span class="pill">총 10명</span><span class="pill">영아 1명 포함</span></div>
+  <div class="actions">
+    <button class="btn" type="button" onclick="window.print()">인쇄 / PDF 저장</button>
+    <button class="btn secondary" type="button" onclick="sharePage()">일정 공유</button>
+  </div>
+  <div id="shareBox" class="share-box">
+    <strong id="shareTitle">공유 URL 생성됨</strong>
+    <div class="share-row">
+      <input id="shareUrl" class="share-input" type="text" readonly>
+      <button class="btn" type="button" onclick="copyShareUrl()">URL 복사</button>
+    </div>
+    <p id="shareMsg" class="share-msg"></p>
+  </div>
+</header>
+
+<section class="card">
+<h2>여행 한눈에 보기</h2>
+<div class="grid">
+ <div class="mini"><h3>12월 24일 목요일</h3><p>저녁 늦게 통고산 자연휴양림 도착 · 체크인 및 휴식</p></div>
+ <div class="mini"><h3>12월 25일 금요일</h3><p>국립울진해양과학관 · 죽변항 중심으로 울진 관광</p></div>
+ <div class="mini"><h3>12월 26일 토요일</h3><p>분천역 산타마을 · 귀가 전 여유가 있으면 봉화 추가 관광</p></div>
+</div>
+</section>
+
+<section class="card">
+<div class="dayhead"><h2>12월 24일(목) · 휴양림 이동</h2><span class="tag">늦은 도착</span></div>
+<div class="timeline">
+ <div class="item"><span class="time">출발 전</span><h3>저녁 식사 및 장보기</h3><p>휴양림 주변은 늦은 시간 식사 선택지가 제한적일 수 있어 이동 중 식사와 다음 날 아침거리, 아이 간식을 준비합니다.</p></div>
+ <div class="item"><span class="time">저녁 늦게</span><h3>국립 통고산 자연휴양림 도착</h3><p>체크인 후 짐 정리와 휴식. 밤 산길 운전 시 결빙·안개에 유의합니다.</p></div>
+</div>
+<p><a href="https://www.google.com/maps/search/?api=1&query=통고산자연휴양림" target="_blank" rel="noopener">통고산 자연휴양림 지도 열기 ↗</a></p>
+</section>
+
+<section class="card">
+<div class="dayhead"><h2>12월 25일(금) · 울진 해양과학관</h2><span class="tag">실내 중심</span></div>
+<div class="timeline">
+ <div class="item"><span class="time">오전</span><h3>휴양림 출발 → 국립울진해양과학관</h3><p>안내 경로 기준 약 34.4km, 약 34분. 실제 시간은 겨울 도로·교통 상황에 따라 달라집니다.</p></div>
+ <div class="item"><span class="time">오전~점심</span><h3>국립울진해양과학관 관람</h3><p>해양과학 전시와 바닷속전망대 등을 둘러봅니다. 시설별 운영 및 입장 마감은 방문 당일 공식 안내를 확인하세요.</p></div>
+ <div class="item"><span class="time">점심</span><h3>죽변항 주변 식사</h3><p>생선구이 등 아이들과 나눠 먹기 쉬운 메뉴를 우선 고려합니다. 10명 단체 좌석은 사전 전화 예약이 좋습니다.</p></div>
+ <div class="item"><span class="time">오후</span><h3>죽변항 짧은 산책 또는 울진아쿠아리움</h3><p>날씨가 좋으면 항구 주변을 짧게 둘러보고, 추우면 실내 관람을 선택합니다.</p></div>
+ <div class="item"><span class="time">저녁</span><h3>숙소 복귀 및 휴식</h3><p>다음 날 봉화 이동을 고려해 일찍 쉬는 일정을 권장합니다.</p></div>
+</div>
+<div class="grid">
+ <div class="mini"><h3>관광</h3><p><a href="https://www.google.com/maps/search/?api=1&query=국립울진해양과학관" target="_blank" rel="noopener">국립울진해양과학관 지도 ↗</a><br><a href="https://www.google.com/maps/search/?api=1&query=죽변항" target="_blank" rel="noopener">죽변항 지도 ↗</a><br><a href="https://www.google.com/maps/search/?api=1&query=울진아쿠아리움" target="_blank" rel="noopener">울진아쿠아리움 지도 ↗</a></p></div>
+ <div class="mini"><h3>식사 후보</h3><p>죽변항 인근 생선구이 식당 또는 대게·회 전문점. 앞서 확인한 식당 후보도 영업 여부와 단체석을 전화로 재확인하세요.</p></div>
+</div>
+</section>
+
+<section class="card">
+<div class="dayhead"><h2>12월 26일(토) · 분천역 산타마을</h2><span class="tag">축제·체험</span></div>
+<div class="timeline">
+ <div class="item"><span class="time">오전</span><h3>울진 숙소 출발 → 분천역 산타마을</h3><p>숙소 위치에 따라 이동시간이 달라집니다. 출발 전 내비게이션으로 겨울철 도로 상황을 확인하세요.</p></div>
+ <div class="item"><span class="time">오전~점심</span><h3>산타마을 관람 및 체험</h3><p>포토존, 마을 산책, 운영 중인 체험시설을 둘러봅니다. 미취학 아동과 영아는 추위에 대비해 짧게 나누어 관람합니다.</p></div>
+ <div class="item"><span class="time">점심</span><h3>분천역 주변 식사</h3><p>현지 식당은 좌석과 영업시간이 제한될 수 있으므로 미리 확인하거나 간단한 대체식을 준비합니다.</p></div>
+ <div class="item"><span class="time">오후</span><h3>귀가 또는 국립백두대간수목원</h3><p>수목원은 관람시간과 입장 마감, 겨울철 운영 시설을 확인한 뒤 시간 여유가 있을 때만 추가합니다.</p></div>
+</div>
+<div class="grid">
+ <div class="mini"><h3>관광</h3><p><a href="https://www.google.com/maps/search/?api=1&query=분천역산타마을" target="_blank" rel="noopener">분천역 산타마을 지도 ↗</a><br><a href="https://www.google.com/maps/search/?api=1&query=국립백두대간수목원" target="_blank" rel="noopener">국립백두대간수목원 지도 ↗</a></p></div>
+ <div class="mini"><h3>식사 후보</h3><p>분천역 인근 식당을 우선 확인하고, 선택지가 부족하면 봉화 방향 이동 중 식사하는 방안도 고려합니다.</p></div>
+</div>
+</section>
+
+<section class="card">
+<h2>가족 10명 이동 체크리스트</h2>
+<div class="grid">
+ <div class="mini"><h3>영아 준비물</h3><ul><li>기저귀·물티슈·여벌 옷</li><li>분유·이유식·보온병</li><li>담요·아기띠·유모차</li><li>수유 및 기저귀 교환 장소 확인</li></ul></div>
+ <div class="mini"><h3>겨울철 준비</h3><ul><li>방한복·장갑·모자·미끄럼 방지 신발</li><li>차량 겨울용품 및 연료 확인</li><li>산간 도로 결빙·안개 확인</li><li>간식과 물, 멀미 대비용품</li></ul></div>
+ <div class="mini"><h3>단체 이동</h3><ul><li>식당에 10명 좌석 사전 문의</li><li>차량별 탑승자·짐 분배</li><li>관광지 주차장과 화장실 확인</li><li>아이들 낮잠 시간을 일정에 반영</li></ul></div>
+</div>
+<div class="note"><strong>일정 조정 안내</strong><br>25일 밤 숙소 위치가 아직 확정되지 않았다면 26일 울진→분천 이동시간과 귀가 경로는 확정할 수 없습니다. 또한 관광지·식당의 영업시간, 축제 프로그램, 체험시설 운영 여부는 날씨와 현장 사정에 따라 바뀔 수 있으니 출발 전 공식 안내와 전화로 확인하세요.</div>
+</section>
+<footer>가족여행 공유용 일정표 · 2026년 12월 24일–26일<br>안전하고 즐거운 여행 되세요.</footer>
+</div>
+<script>
+function buildShareUrl(){
+  if (location.protocol === "http:" || location.protocol === "https:") {
+    return { url: location.href, isLocal: false };
+  }
+  const urlObj = new URL(location.href);
+  urlObj.hash = "trip=2026-12-24_26&members=10";
+  return { url: urlObj.toString(), isLocal: true };
+}
+
+async function sharePage(){
+  const box = document.getElementById("shareBox");
+  const input = document.getElementById("shareUrl");
+  const msg = document.getElementById("shareMsg");
+  const title = document.getElementById("shareTitle");
+  const { url, isLocal } = buildShareUrl();
+
+  input.value = url;
+  box.classList.add("show");
+
+  if (!isLocal) {
+    title.textContent = "공유 URL이 생성되었습니다";
+    msg.textContent = "아래 URL을 복사해 카톡·문자로 공유하세요.";
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: document.title, text: "울진·봉화 가족여행 일정표", url });
+      } catch (e) {}
+    }
+  } else {
+    title.textContent = "로컬 파일 URL 생성됨 (내 기기 전용)";
+    msg.textContent = "현재 파일이 내 폰에 저장된 상태라 file:// 주소는 다른 사람에게 열리지 않습니다. 다른 사람에게 링크로 보내려면 HTML 파일을 웹에 올리거나(예: Netlify Drop, GitHub Pages) PDF/파일로 공유해 주세요.";
+  }
+}
+
+async function copyShareUrl(){
+  const input = document.getElementById("shareUrl");
+  input.select();
+  input.setSelectionRange(0, 99999);
+  if (navigator.clipboard && window.isSecureContext) {
+    try {
+      await navigator.clipboard.writeText(input.value);
+      alert("URL을 복사했습니다.");
+      return;
+    } catch (e) {}
+  }
+  try {
+    document.execCommand("copy");
+    alert("URL을 복사했습니다.");
+  } catch (e) {
+    alert("입력창의 URL을 길게 눌러 직접 복사해 주세요.");
+  }
+}
+</script>
+</body>
+</html>
